@@ -96,6 +96,7 @@ func (c *fakeMQTTClient) SubscribeMultiple(_ map[string]byte, _ mqtt.MessageHand
 func (c *fakeMQTTClient) Unsubscribe(_ ...string) mqtt.Token { return &fakeToken{waitResult: true} }
 
 func (c *fakeMQTTClient) AddRoute(_ string, _ mqtt.MessageHandler) {}
+func (c *fakeMQTTClient) DeleteRoute(_ string) {}
 
 func (c *fakeMQTTClient) OptionsReader() mqtt.ClientOptionsReader { return mqtt.ClientOptionsReader{} }
 
